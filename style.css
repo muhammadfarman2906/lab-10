@@ -1,0 +1,63 @@
+body {
+    margin: 0;
+    background-color: #eeeeee;
+    color: #222222;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background-color: #17365d;
+    color: white;
+    text-align: center;
+    padding: 12px;
+}
+
+nav {
+    background-color: #dbeafe;
+    text-align: center;
+    padding: 10px;
+}
+
+nav a {
+    display: inline-block;
+    margin: 5px;
+}
+
+main {
+    max-width: 700px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: white;
+    border: 1px solid #aaaaaa;
+    line-height: 1.6;
+}
+
+h2 {
+    color: #17365d;
+    border-bottom: 1px solid #aaaaaa;
+}
+
+img, video {
+    max-width: 100%;
+}
+
+a:link {
+    color: #17458a;
+}
+
+a:visited {
+    color: purple;
+}
+
+a:hover {
+    color: darkgreen;
+    text-decoration: underline;
+}
+
+a:focus {
+    outline: 2px solid #17365d;
+}
+
+a:active {
+    color: red;
+}
